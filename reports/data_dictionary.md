@@ -1,6 +1,6 @@
 # Data Dictionary - Folin Fos Timor-Leste
 
-Generated automatically by `src/preprocessing.py` on 2026-12-05 11:48 (Dili time).
+Generated automatically by `src/preprocessing.py` on 2026-12-06 11:09 (Dili time).
 
 ## 1. Raw file `data/raw/agri_prices_raw.csv`
 
