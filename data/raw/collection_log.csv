@@ -111,3 +111,5 @@ run_utc,fonte,status,rows,source_url,message,new_rows_total
 2026-12-29T03:31:15Z,Google Sheet,error,0,,EmptyDataError: No columns to parse from file,0
 2026-12-30T01:47:59Z,WFP/HDX,ok,1583,https://data.humdata.org/dataset/59420553-73fb-4d44-82f1-96bf97ad8c6e/resource/f9d8d15e-0762-4d92-8721-3ebf9b000016/download/wfp_food_prices_tls.csv,last data 2026-09-15,0
 2026-12-30T01:47:59Z,Google Sheet,error,0,,EmptyDataError: No columns to parse from file,0
+2026-12-31T01:32:28Z,WFP/HDX,ok,1583,https://data.humdata.org/dataset/59420553-73fb-4d44-82f1-96bf97ad8c6e/resource/f9d8d15e-0762-4d92-8721-3ebf9b000016/download/wfp_food_prices_tls.csv,last data 2026-09-15,0
+2026-12-31T01:32:28Z,Google Sheet,error,0,,EmptyDataError: No columns to parse from file,0
